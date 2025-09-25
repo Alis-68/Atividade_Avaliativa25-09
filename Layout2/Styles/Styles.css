@@ -1,0 +1,110 @@
+
+.contentMain{
+    border: 50px gray ;
+}
+
+  .content1{
+        display: flex;
+    }
+#box1{
+    background-color: rgb(238, 50, 50);
+    width: 32%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin: 5px;
+}
+
+#box2{
+    background-color: blue;
+    width: 32%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin: 5px;
+}
+
+#box3{
+background-color: rgb(233, 233, 45);
+    width: 32%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin: 5px;
+}
+.content2{
+    display: flex;
+}
+#box4{
+background-color: rgb(136, 34, 231);
+    width: 32%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin: 5px;
+}
+
+#box5{
+background-color: rgb(1, 211, 1);
+    width: 32%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin: 5px;
+}
+#box6{
+background-color: rgb(4, 181, 252);
+    width: 32%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin: 5px;
+}
+.content3{
+    display: flex;
+}
+#box7{
+background-color: rgb(241, 154, 183);
+    width: 32%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin: 5px;
+}
+
+#box8{
+background-color: rgb(49, 166, 212);
+    width: 32%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin: 5px;
+}
+
+#box9{
+background-color: rgb(190, 80, 80);
+    width: 32%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    margin: 5px;
+}
+
